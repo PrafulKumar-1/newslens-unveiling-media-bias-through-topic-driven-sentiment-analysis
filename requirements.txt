@@ -1,0 +1,6 @@
+pandas
+nltk
+sklearn
+matplotlib
+seaborn
+gensim
